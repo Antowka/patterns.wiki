@@ -1,1 +1,3 @@
-Welcome to the patterns wiki!
+# Патерны
+
+* [Fabric Method](https://github.com/Antowka/patterns/wiki/Fabric-Method)
